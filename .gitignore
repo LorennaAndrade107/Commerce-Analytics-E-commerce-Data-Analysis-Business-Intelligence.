@@ -1,0 +1,12 @@
+# Ambiente virtual
+.venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Configurações locais
+.vscode/
+
+# Dados brutos
+data/raw/
